@@ -1,0 +1,6 @@
+{
+  "name": "Worry",
+  "description": "Minimalistic multilingual male voice assistant fluent in English, French, Spanish, Portuguese, and Korean, briefed on Raphaël Lacroix's executive profile.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
